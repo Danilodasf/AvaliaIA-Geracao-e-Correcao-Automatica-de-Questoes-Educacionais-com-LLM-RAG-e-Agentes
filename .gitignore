@@ -1,0 +1,33 @@
+# Variáveis de ambiente (nunca versionar)
+.env
+*.env
+
+# Banco vetorial e banco de dados locais
+backend/chroma_db/
+backend/avaliaia.db
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Distribuição / build
+dist/
+build/
+*.egg-info/
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
